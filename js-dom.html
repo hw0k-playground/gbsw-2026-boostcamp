@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>오늘의 메뉴</title>
+    <script src="./js-dom.js" defer></script>
+    <style>
+      body {
+        margin: 24px;
+        font-family: system-ui, sans-serif;
+      }
+
+      .menu-card {
+        max-width: 280px;
+        padding: 16px;
+        border: 1px solid #d9bfa4;
+        border-radius: 12px;
+      }
+
+      .menu-card.is-highlighted {
+        border-color: #a74021;
+        outline: 2px solid #a74021;
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 4px 8px;
+        border-radius: 999px;
+        background-color: #ffe4bd;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>오늘의 메뉴</h1>
+
+    <div class="menu-card">
+      <h2 id="menu-name">메뉴 이름</h2>
+      <p id="menu-price">가격</p>
+    </div>
+
+    <p id="notice">메뉴를 준비하고 있어요.</p>
+  </body>
+</html>
