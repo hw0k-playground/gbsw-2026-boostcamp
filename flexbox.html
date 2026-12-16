@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flexbox 연습</title>
+    <style>
+      .boxes {
+        min-height: 180px;
+        border: 2px solid #59636b;
+        padding: 12px;
+        display: flex;
+        /* 2번 풀이: justify-content */
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+        flex-direction: column;
+      }
+
+      .box {
+        width: 56px;
+        height: 40px;
+        background: #fbd38d;
+        text-align: center;
+        line-height: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="boxes">
+      <div class="box">A</div>
+      <div class="box">B</div>
+      <div class="box">C</div>
+    </div>
+  </body>
+</html>

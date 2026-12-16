@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>박스 모양 바꾸기</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 24px;
+        background-color: #fff8ee;
+        color: #382216;
+        font-family: system-ui, sans-serif;
+      }
+
+      .examples {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 24px;
+        min-height: 144px;
+      }
+
+      .menu-card {
+        box-sizing: border-box;
+        width: 160px;
+        padding: 16px;
+        border: 1px solid #d9bfa4;
+        border-radius: 16px;
+        background-color: #fff;
+      }
+
+      .menu-card h2 {
+        margin: 0 0 6px;
+        font-size: 19px;
+      }
+
+      .menu-card p {
+        margin: 0;
+      }
+
+      .order-button {
+        padding: 10px 24px;
+        border: 0;
+        border-radius: 999px;
+        background-color: #a74021;
+        color: #fff;
+        font: inherit;
+        font-weight: bold;
+      }
+
+      .popular-badge {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 27px;
+        width: 54px;
+        height: 54px;
+        background-color: #ffd48a;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="examples">
+      <div class="menu-card">
+        <h2>클래식 버거</h2>
+        <p>6,900원</p>
+        <!-- 4번 문제 풀이 -->
+        <button class="order-button" type="button">담기</button>
+      </div>
+      <div class="popular-badge">인기</div>
+    </div>
+  </body>
+</html>

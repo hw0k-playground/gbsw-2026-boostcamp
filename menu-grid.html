@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>오늘의 메뉴</title>
+    <style>
+      body {
+        box-sizing: border-box;
+        max-width: 640px;
+        margin: 24px auto;
+        padding: 0 16px;
+        background-color: #fff8ee;
+        color: #382216;
+        font-family: system-ui, sans-serif;
+      }
+
+      .menu-list {
+        /* 카드의 배치를 여기에 적어보세요. */
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 16px;
+      }
+
+      .menu-card {
+        padding: 14px;
+        border: 1px solid #d9bfa4;
+        border-radius: 10px;
+        background-color: #fff;
+      }
+
+      .menu-card h2 {
+        margin: 0 0 6px;
+        font-size: 18px;
+      }
+
+      .menu-card p {
+        margin: 0;
+      }
+
+      .menu-card.featured {
+        grid-column: 1 / -1;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>오늘의 메뉴</h1>
+    <div class="menu-list">
+      <div class="menu-card featured">
+        <h2>클래식 버거</h2>
+        <p>6,900원</p>
+      </div>
+      <div class="menu-card">
+        <h2>치즈 버거</h2>
+        <p>7,400원</p>
+      </div>
+      <div class="menu-card">
+        <h2>치킨 버거</h2>
+        <p>6,500원</p>
+      </div>
+      <div class="menu-card">
+        <h2>감자튀김</h2>
+        <p>2,500원</p>
+      </div>
+      <div class="menu-card">
+        <h2>치즈스틱</h2>
+        <p>3,000원</p>
+      </div>
+      <div class="menu-card">
+        <h2>레몬에이드</h2>
+        <p>3,500원</p>
+      </div>
+      <div class="menu-card">
+        <h2>아이스크림</h2>
+        <p>1,500원</p>
+      </div>
+    </div>
+  </body>
+</html>
