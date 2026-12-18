@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  background: #fff8ee;
+  color: #382216;
+  font-family: system-ui, sans-serif;
+}
+
+.menu-page {
+  max-width: 640px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+.menu-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.menu-card {
+  box-sizing: border-box;
+  width: 180px;
+  padding: 16px;
+  border: 1px solid #d9bfa4;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.menu-card h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.menu-card p {
+  margin: 0;
+}
+
+.menu-card p + p {
+  margin-top: 8px;
+}

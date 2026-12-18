@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>장바구니 변경 미리보기</title>
+    <script src="./js-data.js" defer></script>
+    <style>
+      body {
+        max-width: 640px;
+        margin: 24px auto;
+        padding: 0 16px;
+        font-family: system-ui, sans-serif;
+      }
+
+      pre {
+        padding: 12px;
+        border-radius: 8px;
+        background-color: #fff3e4;
+        white-space: pre-wrap;
+        font: inherit;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>장바구니 변경 미리보기</h1>
+
+    <h2>변경 전 장바구니</h2>
+    <pre id="before"></pre>
+
+    <h2>변경 후 장바구니</h2>
+    <pre id="after">아직 변경한 상품이 없어요.</pre>
+
+    <p id="search-result" role="status"></p>
+  </body>
+</html>

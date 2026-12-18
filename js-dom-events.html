@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>클래식 세트 주문</title>
+    <script src="./js-dom-events.js" defer></script>
+  </head>
+  <body>
+    <h1>클래식 세트 주문</h1>
+
+    <label for="quantity">수량</label>
+    <input id="quantity" type="number" min="1" max="10" step="1" value="1" />
+
+    <p id="total" aria-live="polite">예상 합계 8900원</p>
+    <button id="order-button" type="button">주문 확인</button>
+    <p id="order-message" role="status"></p>
+  </body>
+</html>
